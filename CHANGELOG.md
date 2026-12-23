@@ -2,6 +2,10 @@
 
 All notable changes to DeGoogler will be documented in this file.
 
+## Unreleased
+
+- Fixed: opening the site no longer deletes the offline copies of other sites hosted at the same address.
+
 ## [v0.1.2] 2026-10-09
 
 - Fixed a plan-sync loop that could freeze the migration wizard as soon as it loaded. Browser Assistant imports and local checklist updates still sync.
